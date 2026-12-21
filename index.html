@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AhaMorrow Analytics is a private, owner-authorized YouTube performance reporting tool.">
+  <title>AhaMorrow Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="layout header-inner">
+      <a class="brand" href="index.html">AhaMorrow <span>Analytics</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="layout">
+    <div class="intro">
+      <h1>Private YouTube analytics for AhaMorrow</h1>
+      <p class="lead">An internal, read-only reporting tool that helps the AhaMorrow channel owner understand video performance and audience engagement.</p>
+      <p>Access is limited to the channel owner and operators expressly authorized by that owner. The tool uses Google OAuth with the owner's consent and verifies the authorized YouTube channel before requesting its reports.</p>
+    </div>
+    <section aria-labelledby="purpose">
+      <h2 id="purpose">What the tool does</h2>
+      <ul>
+        <li>Reads official channel statistics, video identifiers, publication details and performance metrics.</li>
+        <li>Generates private, time-limited reports for the channel owner's content planning.</li>
+        <li>Uses only read operations. It requests no ability to publish, edit or delete YouTube content.</li>
+      </ul>
+      <p>This public website provides information about the tool. No Google account data, analytics reports or OAuth credentials are displayed here.</p>
+    </section>
+    <section aria-labelledby="permissions">
+      <h2 id="permissions">Google permissions</h2>
+      <p>Exactly two OAuth scopes are required for the reporting tool.</p>
+      <dl class="scope-list">
+        <div>
+          <dt><code>https://www.googleapis.com/auth/youtube.readonly</code></dt>
+          <dd>Reads the authorized channel identity, video metadata and account statistics.</dd>
+        </div>
+        <div>
+          <dt><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></dt>
+          <dd>Reads non-monetary YouTube Analytics reports for the authorized channel.</dd>
+        </div>
+      </dl>
+      <p class="small"><a href="https://developers.google.com/youtube/reporting/guides/authorization">Official Google OAuth scope documentation</a></p>
+    </section>
+    <section class="notice" aria-labelledby="control">
+      <h2 id="control">Privacy and account control</h2>
+      <p>Learn how reporting data is used, stored and deleted in our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>. You may withdraw access at any time in your <a href="https://security.google.com/settings/security/permissions">Google Account connections</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="layout footer-inner">
+      <span>AhaMorrow Analytics</span>
+      <a href="mailto:ahamorrow@gmail.com">Contact support</a>
+    </div>
+  </footer>
+</body>
+</html>
