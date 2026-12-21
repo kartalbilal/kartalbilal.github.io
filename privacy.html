@@ -28,19 +28,19 @@
     </div>
     <section aria-labelledby="data">
       <h2 id="data">Information we access</h2>
-      <p>With the channel owner's Google OAuth consent, the tool reads the authorized AhaMorrow channel identity, channel counts, video identifiers, titles, publication dates and non-monetary performance data. Metrics include views, engaged views, watch time, average viewing duration and percentage, subscribers gained and lost, likes, comment and share counts, and traffic-source statistics where available.</p>
+      <p>With the channel owner's Google OAuth consent, the tool reads the authorized AhaMorrow channel identity, channel counts, video identifiers, titles, publication dates and non-monetary performance data. Metrics include views, engaged views, watch time, average viewing duration and percentage, subscribers gained and lost, likes, comment and share counts, and traffic-source statistics where available. It also reads YouTube's native aggregate audience watch ratio and relative retention performance at video elapsed-time positions, including organic audience reports where available.</p>
       <p>We request only <code>https://www.googleapis.com/auth/youtube.readonly</code> and <code>https://www.googleapis.com/auth/yt-analytics.readonly</code>. The tool does not collect viewer identities, comment text, Google passwords, monetary reports or unrelated Google account data.</p>
     </section>
     <section aria-labelledby="use">
       <h2 id="use">Use and sharing</h2>
-      <p>Google user data is used exclusively to prepare private channel-performance reports and help the authorized channel owner evaluate content. The channel owner and expressly authorized operators may access these reports as needed to provide this function. GitHub Actions processes the data as a hosting and computing service for the private reporting workflow.</p>
-      <p>Google user data is never made public, sold, used for advertising, used to train generalized AI or machine-learning models, or shared for third-party marketing or profiling. We do not transfer it to third parties for unrelated purposes.</p>
+      <p>Google user data is used exclusively to prepare private channel-performance reports and help the authorized channel owner evaluate content and make editorial choices about future topics, openings, pacing and presentation. The tool uses official aggregate audience-retention metrics as reported by YouTube. It does not calculate replacement or derived numerical performance metrics from Google API data. The channel owner and expressly authorized operators may access these reports as needed to provide this function. GitHub Actions processes the data as a hosting and computing service for the private reporting workflow.</p>
+      <p>Google user data is never made public, sold, used for advertising, used to train AI or machine-learning models, or shared for third-party marketing or profiling. We do not transfer it to third parties for unrelated purposes.</p>
       <p>AhaMorrow Analytics' use and transfer of information from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
     </section>
     <section aria-labelledby="storage">
       <h2 id="storage">Storage and retention</h2>
       <p>OAuth credentials needed for authorized recurring access are stored as an encrypted GitHub Actions secret in a private repository. Credentials are used only for the reporting operation and are kept out of public pages, source-code history and logs. Access is restricted to the owner and authorized operators.</p>
-      <p>Generated JSON and text reports are stored in private, time-limited GitHub Actions artifacts configured for a maximum of seven days. Reports and credentials are excluded from the public website and source-code history. The owner can ask for reports and credentials to be deleted sooner.</p>
+      <p>Generated JSON and text reports, including aggregate audience-retention results, are stored in private, time-limited GitHub Actions artifacts configured for a maximum of seven days. Reports, raw Google API data and credentials are excluded from the public website and source-code history. The owner can ask for reports and credentials to be deleted sooner.</p>
     </section>
     <section aria-labelledby="site">
       <h2 id="site">This public website</h2>
